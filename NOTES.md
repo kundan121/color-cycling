@@ -36,3 +36,7 @@
 - 2026-12-16 | Step 5.3 | CHANGELOG.md written. Tag and push are the owner's.
 2026-12-16 | Step 6.1 | Wrote docs/launch/hn.md, community.md, short.md. Numbers used (5 runs, rounds 2,2,1,1,1, three rounds, two seconds) all come from docs/trials.md. Model names, GIF pick and subject-clear judgement are marked PLACEHOLDER (owner queue rows 5 and 7). Nothing posted.
 2026-12-16 | Steps 6.2, 6.3 | Owner steps (public repo, topics, install test, posts, day 1/2/7 star counts); queued as rows 9 and 10, no START.md answer covers them.
+- 2026-12-16 | Step 3.4 | Owner said "All 8 post" in chat; recorded in docs/gallery-review.md. 8 of 8 post (gate 6). No fixes; recipes.md already updated. Committed.
+- 2026-12-16 | Phase 3 exit check | 8 json, 8 GIF, 8 HTML; 8 scenes marked post; 28 passed. Passed.
+- 2026-12-16 | Step 4.2 | Owner said "All 5 clear" in chat; "Subject clear" set to yes for all five. docs/trials/1-5.json present. Trial model names were not reported.
+- 2026-12-16 | Step 4.3 | 5 of 5 pass (gate 4); median rounds 1, median minutes 0.8; no skill edits needed; description check printed 460. Passed.
