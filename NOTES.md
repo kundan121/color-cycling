@@ -40,3 +40,5 @@
 - 2026-12-16 | Phase 3 exit check | 8 json, 8 GIF, 8 HTML; 8 scenes marked post; 28 passed. Passed.
 - 2026-12-16 | Step 4.2 | Owner said "All 5 clear" in chat; "Subject clear" set to yes for all five. docs/trials/1-5.json present. Trial model names were not reported.
 - 2026-12-16 | Step 4.3 | 5 of 5 pass (gate 4); median rounds 1, median minutes 0.8; no skill edits needed; description check printed 460. Passed.
+- 2026-12-16 | README and docs/launch | replaced pending-judgement statements with the owner verdict; README keeps the four GIFs (owner confirmed, so no longer provisional).
+- 2026-12-16 | Phase 4 exit check | Passes 5 of 5 and summary numbers counted from the table, but "with model names" is not met (not reported). Left unticked, queue row 11.

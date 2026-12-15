@@ -35,7 +35,7 @@ The scene format has nine layer operations: `fill`, `polygon`, `line`, `rect`, `
 
 ## Trial results
 
-Five fresh agent runs, each given only a one-line prompt and the `skills` folder (see `docs/trials.md`). All five scenes passed the validator within three rounds (rounds used: 2, 2, 1, 1, 1). Whether each subject is recognisable within two seconds is a visual judgement that is still pending, so no picture-quality score is claimed yet. The runs were made by general-purpose subtasks of one coding agent; the model name was not reported.
+Five fresh agent runs, each given only a one-line prompt and the `skills` folder (see `docs/trials.md`). All five scenes passed the validator within three rounds (rounds used: 2, 2, 1, 1, 1). The owner looked at each result and judged all five subjects clear, so 5 of 5 trials passed. The runs were made by general-purpose subtasks of one coding agent; the model name was not reported.
 
 ## The full gallery
 
