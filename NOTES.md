@@ -28,3 +28,4 @@
   - snow-village: still 0-2 sky,3-5 snow ground,6 wall,7 roof,8 eave/door,9-10 pine,11 smoke marker (= sky color),12 chimney; snow-sky 13-24 (12x2) over 0; snow-wall 25-36 (12x2) over 6; window 37-42 (6x10) painted index 37; smoke 43-46 (4x5,-1 rising) y-flow over 11. Loop 120.
   Round 1 only (no visual look; judging by eye is the owner's). Validator: all four RESULT pass, loop_frames 60/24/24/120 match the table, no WARN lines, so no WARN notes needed. Sheet tiles 1-3 differ from tile 0 for all four (pixel comparison).
 - 2026-12-16 | Step 3.3 | Gallery rendered (8 GIF + 8 HTML). All RESULT pass; moving_share 0.083-0.383 (limit 0.05-0.45); loop_seconds max 19.2 (limit 20); largest GIF neon-rain 1,220,612 bytes (limit 3 MB).
+- 2026-12-16 | Step 3.4 | Owner judging queued (OWNER_QUEUE row 4). Item 4 done: recipes.md gained snow, smoke, lava, sparks, sea, lamp recipes. Phase 3 exit: 8 json, 8 GIF, 8 HTML present; 28 passed; gallery-review.md missing (owner).
