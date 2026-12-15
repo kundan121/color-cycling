@@ -42,3 +42,4 @@
 - 2026-12-16 | Step 4.3 | 5 of 5 pass (gate 4); median rounds 1, median minutes 0.8; no skill edits needed; description check printed 460. Passed.
 - 2026-12-16 | README and docs/launch | replaced pending-judgement statements with the owner verdict; README keeps the four GIFs (owner confirmed, so no longer provisional).
 - 2026-12-16 | Phase 4 exit check | Passes 5 of 5 and summary numbers counted from the table, but "with model names" is not met (not reported). Left unticked, queue row 11.
+2026-12-16 | Phase 4 exit check | 5 of 5 pass. Model claude-sonnet-5-5, read from the trial session logs.
