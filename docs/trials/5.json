@@ -1,0 +1,36 @@
+{
+ "name": "Aurora over a frozen lake",
+ "width": 96, "height": 64, "scale": 6, "frame_ms": 80,
+ "palette": [
+  "#070b1f","#0b1530","#10203f","#16304a","#0a1220","#131c33","#c9dff0","#8fb4d0",
+  "#5f86a8","#e8eef5","#2a3550","#d9661f","#f2a04a","#ffd27a","#1f6b4a","#1a4a5a",
+  "#070b1f","#0f4a3a","#1f9a5a","#4fe08a","#b8ffd0","#4fe08a","#1f9a5a","#0f4a3a",
+  "#070b1f","#070b1f","#2a3a6a","#ffffff","#2a3a6a","#070b1f",
+  "#1a5a5a","#2a8a6a","#4fc08a","#2a8a6a"
+ ],
+ "cycles": [
+  {"name":"aurora","start":16,"length":8,"step_frames":3,"direction":1},
+  {"name":"stars","start":24,"length":6,"step_frames":5,"direction":1},
+  {"name":"reflect","start":30,"length":4,"step_frames":3,"direction":-1}
+ ],
+ "layers": [
+  {"op":"vgradient","rect":[0,0,96,40],"colors":[0,0,1,2,3]},
+  {"op":"scatter","rect":[0,0,96,14],"cycle":"stars","count":45,"seed":4,"over":0},
+  {"op":"polygon","points":[[0,8],[20,5],[45,12],[70,6],[96,10],[96,30],[70,34],[40,28],[0,32]],"color":14,"over":0},
+  {"op":"polygon","points":[[0,8],[20,5],[45,12],[70,6],[96,10],[96,30],[70,34],[40,28],[0,32]],"color":14,"over":1},
+  {"op":"polygon","points":[[0,8],[20,5],[45,12],[70,6],[96,10],[96,30],[70,34],[40,28],[0,32]],"color":14,"over":2},
+  {"op":"flow","rect":[0,4,96,32],"cycle":"aurora","axis":"x","band":3,"wobble":10,"seed":14,"over":14},
+  {"op":"polygon","points":[[0,40],[0,32],[10,28],[22,35],[34,30],[48,36],[62,29],[78,34],[90,28],[96,32],[96,40]],"color":4},
+  {"op":"rect","rect":[0,40,96,24],"color":8},
+  {"op":"vgradient","rect":[0,40,96,24],"colors":[8,7,7,8],"dither":true},
+  {"op":"ellipse","rect":[8,43,80,14],"color":15},
+  {"op":"flow","rect":[8,43,80,14],"cycle":"reflect","axis":"x","band":3,"wobble":6,"seed":5,"over":15},
+  {"op":"sprinkle","rect":[0,41,96,23],"color":6,"count":40,"seed":8},
+  {"op":"sprinkle","rect":[0,41,96,23],"color":9,"count":14,"seed":9},
+  {"op":"ellipse","rect":[56,54,34,6],"color":10},
+  {"op":"polygon","points":[[60,56],[72,43],[84,56]],"color":11},
+  {"op":"polygon","points":[[72,43],[84,56],[74,56]],"color":12},
+  {"op":"polygon","points":[[69,56],[72,49],[75,56]],"color":13},
+  {"op":"line","from":[72,43],"to":[72,40],"color":9}
+ ]
+}

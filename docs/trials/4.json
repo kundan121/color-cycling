@@ -1,0 +1,43 @@
+{
+ "name": "River in the forest",
+ "width": 96, "height": 64, "scale": 6, "frame_ms": 80,
+ "palette": ["#7ec8f0","#a8dcf5","#cdeefa","#6b9e7a","#1f4d2b","#2f6b34","#4a8c3f","#5a3a22","#4a4a52","#6a6a72","#8a8a90","#5ea044","#3d7a35","#2f74c0","#3a80c8","#5aa2e0",
+  "#1d4f8f","#2f74c0","#5aa2e0","#a8d4f5","#5aa2e0","#2f74c0",
+  "#2a62a8","#3a7cc4","#4f94d8","#3a7cc4",
+  "#4f94d8","#8cc4ec","#c8e6f8","#8cc4ec"],
+ "cycles": [
+  {"name":"fall","start":16,"length":6,"step_frames":1,"direction":1},
+  {"name":"river","start":22,"length":4,"step_frames":4,"direction":1},
+  {"name":"pool","start":26,"length":4,"step_frames":3,"direction":1}
+ ],
+ "layers": [
+  {"op":"vgradient","rect":[0,0,96,30],"colors":[0,1,2]},
+  {"op":"polygon","points":[[0,30],[0,20],[14,15],[30,21],[48,13],[66,20],[84,14],[96,19],[96,30]],"color":3},
+  {"op":"rect","rect":[0,28,96,20],"color":5},
+  {"op":"vgradient","rect":[0,28,96,20],"colors":[4,5,6]},
+  {"op":"polygon","points":[[0,30],[6,18],[12,30]],"color":4},
+  {"op":"polygon","points":[[10,32],[18,16],[26,32]],"color":5},
+  {"op":"polygon","points":[[24,30],[31,14],[38,30]],"color":4},
+  {"op":"polygon","points":[[84,32],[91,17],[96,32]],"color":5},
+  {"op":"polygon","points":[[0,40],[7,24],[14,40]],"color":4},
+  {"op":"polygon","points":[[12,44],[21,26],[30,44]],"color":5},
+  {"op":"polygon","points":[[28,42],[36,24],[44,42]],"color":4},
+  {"op":"rect","rect":[20,40,3,8],"color":7},
+  {"op":"rect","rect":[5,38,3,10],"color":7},
+  {"op":"rect","rect":[35,40,3,8],"color":7},
+  {"op":"polygon","points":[[50,48],[52,24],[58,20],[76,20],[80,26],[82,48]],"color":9},
+  {"op":"polygon","points":[[50,48],[52,24],[56,24],[56,48]],"color":8},
+  {"op":"polygon","points":[[76,22],[80,26],[82,48],[76,48]],"color":10},
+  {"op":"rect","rect":[58,18,16,3],"color":11},
+  {"op":"rect","rect":[0,46,96,18],"color":13},
+  {"op":"rect","rect":[0,45,96,2],"color":12},
+  {"op":"polygon","points":[[0,60],[20,64],[0,64]],"color":11},
+  {"op":"polygon","points":[[96,56],[78,64],[96,64]],"color":11},
+  {"op":"rect","rect":[58,21,14,26],"color":14},
+  {"op":"ellipse","rect":[52,46,28,10],"color":15},
+  {"op":"flow","rect":[58,21,14,26],"cycle":"fall","axis":"y","band":2,"wobble":6,"seed":11,"over":14},
+  {"op":"flow","rect":[0,47,96,17],"cycle":"river","axis":"x","band":3,"wobble":6,"seed":5,"over":13},
+  {"op":"flow","rect":[52,46,28,10],"cycle":"pool","axis":"x","band":2,"wobble":4,"seed":8,"over":15},
+  {"op":"sprinkle","rect":[0,28,96,16],"color":11,"count":40,"seed":2}
+ ]
+}

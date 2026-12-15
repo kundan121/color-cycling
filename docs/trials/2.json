@@ -1,0 +1,41 @@
+{
+ "name": "Cabin fireplace",
+ "width": 96, "height": 64, "scale": 6, "frame_ms": 80,
+ "palette": [
+  "#120c0a","#1e1410","#2e2018","#3f2c1e","#4a4a50","#6a6a72","#8a8a92","#0a0505",
+  "#5a3a22","#7a5232","#3a2a20","#7a1c0a","#4a2a18",
+  "#7a1c0a","#c2410c","#f59e0b","#fde68a","#f59e0b","#c2410c",
+  "#0a0505","#0a0505","#e0560c","#fde68a","#0a0505","#0a0505",
+  "#4a2c1a","#5e381e","#76461f","#5e381e"
+ ],
+ "cycles": [
+  {"name":"fire","start":13,"length":6,"step_frames":1,"direction":-1},
+  {"name":"sparks","start":19,"length":6,"step_frames":4,"direction":1},
+  {"name":"glow","start":25,"length":4,"step_frames":5,"direction":1}
+ ],
+ "layers": [
+  {"op":"vgradient","rect":[0,0,96,56],"colors":[0,1,1,2]},
+  {"op":"rect","rect":[0,56,96,8],"color":8},
+  {"op":"line","from":[0,56],"to":[95,56],"color":10},
+  {"op":"rect","rect":[4,0,1,56],"color":0},
+  {"op":"rect","rect":[88,0,1,56],"color":0},
+  {"op":"rect","rect":[10,0,1,56],"color":2},
+  {"op":"rect","rect":[82,0,1,56],"color":2},
+  {"op":"sprinkle","rect":[0,0,96,56],"color":3,"count":50,"seed":8},
+  {"op":"rect","rect":[22,12,52,44],"color":4},
+  {"op":"sprinkle","rect":[22,12,52,44],"color":5,"count":160,"seed":3},
+  {"op":"sprinkle","rect":[22,12,52,44],"color":6,"count":40,"seed":9},
+  {"op":"rect","rect":[16,8,64,4],"color":9},
+  {"op":"rect","rect":[16,12,64,1],"color":8},
+  {"op":"rect","rect":[32,26,32,30],"color":7},
+  {"op":"rect","rect":[31,25,34,1],"color":6},
+  {"op":"rect","rect":[0,56,96,1],"color":10},
+  {"op":"ellipse","rect":[14,57,68,7],"color":12},
+  {"op":"flow","rect":[14,57,68,7],"cycle":"glow","axis":"x","band":4,"wobble":2,"seed":5,"over":12},
+  {"op":"rect","rect":[34,52,28,4],"color":10},
+  {"op":"ellipse","rect":[36,49,24,5],"color":10},
+  {"op":"polygon","points":[[37,50],[38,40],[41,34],[43,38],[46,28],[49,36],[52,30],[54,38],[57,34],[58,42],[59,50]],"color":11},
+  {"op":"flow","rect":[36,27,24,24],"cycle":"fire","axis":"y","band":2,"wobble":5,"seed":3,"over":11},
+  {"op":"scatter","rect":[33,26,30,24],"cycle":"sparks","count":70,"seed":21,"over":7}
+ ]
+}
