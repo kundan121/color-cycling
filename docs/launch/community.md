@@ -1,6 +1,6 @@
 Title: Your coding agent can now paint moving pixel art, with no image model
 
-Post for a community of people who use coding agents (draft; owner posts it, with a GIF attached: [PLACEHOLDER: owner picks the GIF]).
+Post for a community of people who use coding agents (draft; owner posts it, with a GIF attached: gallery/waterfall-night.gif).
 
 I built color-cycling, a skill for coding agents. You ask for a scene, for example a harbor at dusk with a blinking lighthouse, and the agent writes a small scene file. Scripts check it and render a looping GIF and a web page.
 
@@ -12,6 +12,6 @@ How it went when I tested it: I gave five fresh agent runs only a one-line promp
 
 A limit: the format is for small pictures and only moves by cycling palette blocks. It cannot animate a walking character.
 
-Install: npx skills add OWNER/color-cycling  [PLACEHOLDER: owner's user name]
+Install: npx skills add kundan121/color-cycling
 
 If you make a scene, I would like to see it.

@@ -10,10 +10,10 @@ One picture, no extra frames: your coding agent paints a pixel scene and makes i
 ## Install
 
 ```text
-npx skills add OWNER/color-cycling
+npx skills add kundan121/color-cycling
 
 # or, as a Claude Code plugin from a local clone:
-git clone https://github.com/OWNER/color-cycling
+git clone https://github.com/kundan121/color-cycling
 claude --plugin-dir color-cycling
 ```
 

@@ -10,6 +10,6 @@ Trial: Five fresh agent runs got only a one-line prompt and the skill folder. Al
 
 One limit: scenes are small, and a scene can only move by cycling palette blocks, so it cannot show a character walking or a camera move.
 
-Attach: [PLACEHOLDER: owner picks the GIF].
-Repo: https://github.com/OWNER/color-cycling  [PLACEHOLDER: owner's user name]
+Attach: gallery/waterfall-night.gif.
+Repo: https://github.com/kundan121/color-cycling
 
