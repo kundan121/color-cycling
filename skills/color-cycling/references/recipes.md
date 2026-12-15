@@ -79,3 +79,40 @@ Cycle: on, on, on, brighter, on, off. `step_frames` 5. Paint the sign with the f
 ## Glow on the ground
 
 Cycle: four close warm browns, `step_frames` 5. Draw an ellipse in a still marker color and flow over it with `axis` "x" and `band` 4.
+
+## Snow over walls
+
+Same as rain, with `step_frames` 2. One cycle per background color: ten entries of the background, then a dim and a bright flake. Use `over` with the wall color and a second cycle for the sky. See `examples/snow-village.json`.
+
+```json
+{"op": "flow", "rect": [0, 24, 96, 24], "cycle": "snow-wall", "axis": "y", "wobble": 30, "seed": 6, "lanes": 0.3, "over": 6}
+```
+
+## Chimney smoke
+
+Cycle: four grays, `step_frames` 5, `direction` -1 so that it rises. Draw an ellipse above the chimney in a still marker color that looks like the sky, then flow over the marker.
+
+```json
+{"op": "ellipse", "rect": [54, 2, 9, 12], "color": 11},
+{"op": "flow", "rect": [14, 0, 52, 22], "cycle": "smoke", "axis": "y", "band": 2, "wobble": 3, "seed": 4, "over": 11}
+```
+
+## Lava river
+
+Cycle: the fire ramp, `step_frames` 2. Draw the river in a still marker color, then flow along `x` over it.
+
+```json
+{"op": "flow", "rect": [0, 46, 96, 15], "cycle": "lava", "axis": "x", "band": 3, "wobble": 6, "seed": 5, "over": 8}
+```
+
+## Sparks
+
+Like embers: background, background, orange, yellow, background, background, `step_frames` 4. The background entries must equal the color behind the scatter rectangle.
+
+## Sea and sun reflection
+
+Sea: six close purples or blues, `step_frames` 4, `axis` "x" over a sea marker. Reflection: four warm yellows, `step_frames` 3, `axis` "x" with `band` 2, over its own still marker drawn as a trapezoid under the sun. See `examples/sunset-sea.json`.
+
+## Lamp blink
+
+A lamp is a blink cycle (on, on, on, brighter, on, off) with `step_frames` 10. Paint the lamp with the first index of the block. See `examples/lighthouse-storm.json`.
