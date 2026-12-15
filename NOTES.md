@@ -29,3 +29,5 @@
   Round 1 only (no visual look; judging by eye is the owner's). Validator: all four RESULT pass, loop_frames 60/24/24/120 match the table, no WARN lines, so no WARN notes needed. Sheet tiles 1-3 differ from tile 0 for all four (pixel comparison).
 - 2026-12-16 | Step 3.3 | Gallery rendered (8 GIF + 8 HTML). All RESULT pass; moving_share 0.083-0.383 (limit 0.05-0.45); loop_seconds max 19.2 (limit 20); largest GIF neon-rain 1,220,612 bytes (limit 3 MB).
 - 2026-12-16 | Step 3.4 | Owner judging queued (OWNER_QUEUE row 4). Item 4 done: recipes.md gained snow, smoke, lava, sparks, sea, lamp recipes. Phase 3 exit: 8 json, 8 GIF, 8 HTML present; 28 passed; gallery-review.md missing (owner).
+- 2026-12-16 | Step 4.1 | docs/trials.md created with five prompts.
+- 2026-12-16 | Step 4.2 | Five trials run by subtasks (answer from START.md). All 5 scene.json re-validated by builder: pass. Rounds 2,2,1,1,1. Subject clear queued for owner (OWNER_QUEUE row 5). Finding: Pillow MemoryError when rendering GIF at scale 6 with 120-240 frames (trials 1 and 2).

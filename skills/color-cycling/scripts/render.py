@@ -23,8 +23,11 @@ def frame_image(scene, grid, frame):
 
 
 def write_gif(scene, grid, path):
-    frames = [frame_image(scene, grid, f).convert("RGB") for f in range(cyclelib.loop_frames(scene["cycles"]))]
-    frames[0].save(path, save_all=True, append_images=frames[1:], duration=scene.get("frame_ms", 80), loop=0)
+    total = cyclelib.loop_frames(scene["cycles"])
+    # Frames are made one at a time, so memory stays low for long loops at a large scale.
+    rest = (frame_image(scene, grid, f).convert("RGB") for f in range(1, total))
+    frame_image(scene, grid, 0).convert("RGB").save(
+        path, save_all=True, append_images=rest, duration=scene.get("frame_ms", 80), loop=0)
 
 
 def write_sheet(scene, grid, path):
