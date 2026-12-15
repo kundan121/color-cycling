@@ -1,0 +1,39 @@
+{
+  "name": "waterfall-night",
+  "width": 96,
+  "height": 64,
+  "scale": 6,
+  "frame_ms": 80,
+  "palette": [
+    "#0a0e24", "#121a3a", "#1c2a52", "#2b3f6e",
+    "#1a1f2e", "#262d40", "#343d55", "#0f2a1e",
+    "#17402b", "#235c3a", "#e8e4c9",
+    "#1d4f8f", "#2f74c0", "#5aa2e0", "#a8d4f5", "#5aa2e0", "#2f74c0",
+    "#0e2f5c", "#17467f", "#2563a8", "#17467f",
+    "#0a0e24", "#0a0e24", "#8f96b8", "#ffffff", "#8f96b8", "#0a0e24"
+  ],
+  "cycles": [
+    {"name": "fall", "start": 11, "length": 6, "step_frames": 1, "direction": 1},
+    {"name": "pool", "start": 17, "length": 4, "step_frames": 4, "direction": 1},
+    {"name": "stars", "start": 21, "length": 6, "step_frames": 5, "direction": 1}
+  ],
+  "layers": [
+    {"op": "vgradient", "rect": [0, 0, 96, 40], "colors": [0, 1, 2]},
+    {"op": "scatter", "rect": [0, 0, 96, 24], "cycle": "stars", "count": 60, "seed": 4},
+    {"op": "ellipse", "rect": [70, 5, 11, 11], "color": 10},
+    {"op": "ellipse", "rect": [67, 4, 10, 10], "color": 1},
+    {"op": "polygon", "points": [[0, 40], [0, 22], [14, 12], [26, 20], [34, 14], [40, 18], [40, 40]], "color": 4},
+    {"op": "polygon", "points": [[54, 40], [54, 16], [62, 10], [74, 18], [84, 13], [96, 22], [96, 40]], "color": 4},
+    {"op": "polygon", "points": [[0, 40], [0, 30], [12, 22], [22, 28], [40, 24], [40, 40]], "color": 5},
+    {"op": "polygon", "points": [[54, 40], [54, 24], [66, 20], [80, 28], [96, 26], [96, 40]], "color": 5},
+    {"op": "sprinkle", "rect": [0, 22, 96, 18], "color": 6, "count": 60, "seed": 2, "over": 5},
+    {"op": "rect", "rect": [40, 14, 14, 32], "color": 2},
+    {"op": "flow", "rect": [41, 14, 12, 32], "cycle": "fall", "axis": "y", "band": 2, "wobble": 9, "seed": 11},
+    {"op": "rect", "rect": [0, 40, 96, 24], "color": 7},
+    {"op": "polygon", "points": [[10, 64], [18, 50], [34, 45], [62, 45], [80, 50], [88, 64]], "color": 3},
+    {"op": "flow", "rect": [0, 44, 96, 20], "cycle": "pool", "axis": "x", "band": 3, "wobble": 7, "seed": 5, "over": 3},
+    {"op": "sprinkle", "rect": [0, 40, 96, 24], "color": 8, "count": 220, "seed": 9, "over": 7},
+    {"op": "sprinkle", "rect": [0, 40, 96, 24], "color": 9, "count": 60, "seed": 10, "over": 7},
+    {"op": "sprinkle", "rect": [36, 43, 24, 5], "color": 14, "count": 26, "seed": 3}
+  ]
+}

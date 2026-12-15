@@ -1,0 +1,36 @@
+{
+  "name": "aurora",
+  "width": 96,
+  "height": 64,
+  "scale": 6,
+  "frame_ms": 100,
+  "palette": [
+    "#050914", "#0a1226", "#101c38",
+    "#dfe7f2", "#b8c6da", "#8fa1bd",
+    "#1b2233", "#2a1a12", "#12161f",
+    "#0a1226", "#0d3b3a", "#12705a", "#2fbf8a", "#8ef0c0", "#2fbf8a", "#12705a", "#0d3b3a",
+    "#f6c453", "#f2a93b", "#f6c453", "#ffe08a",
+    "#ffffff"
+  ],
+  "cycles": [
+    {"name": "aurora", "start": 9, "length": 8, "step_frames": 3, "direction": 1},
+    {"name": "window", "start": 17, "length": 4, "step_frames": 6, "direction": 1}
+  ],
+  "layers": [
+    {"op": "vgradient", "rect": [0, 0, 96, 46], "colors": [0, 1, 2]},
+    {"op": "sprinkle", "rect": [0, 0, 96, 30], "color": 21, "count": 40, "seed": 5},
+    {"op": "polygon", "points": [[4, 30], [10, 8], [30, 4], [52, 10], [74, 3], [92, 9], [88, 24], [70, 20], [50, 27], [28, 21], [12, 28]], "color": 8},
+    {"op": "flow", "rect": [0, 0, 96, 32], "cycle": "aurora", "axis": "x", "band": 3, "wobble": 10, "seed": 14, "over": 8},
+    {"op": "polygon", "points": [[0, 46], [0, 34], [16, 26], [30, 36], [44, 30], [60, 38], [78, 28], [96, 36], [96, 46]], "color": 6},
+    {"op": "rect", "rect": [0, 46, 96, 18], "color": 3},
+    {"op": "polygon", "points": [[0, 52], [20, 47], [44, 50], [70, 46], [96, 51], [96, 64], [0, 64]], "color": 4},
+    {"op": "sprinkle", "rect": [0, 46, 96, 18], "color": 5, "count": 70, "seed": 2},
+    {"op": "rect", "rect": [58, 40, 18, 9], "color": 7},
+    {"op": "polygon", "points": [[55, 41], [67, 33], [79, 41]], "color": 8},
+    {"op": "rect", "rect": [62, 43, 4, 4], "color": 17},
+    {"op": "rect", "rect": [70, 43, 3, 6], "color": 8},
+    {"op": "polygon", "points": [[10, 50], [14, 36], [18, 50]], "color": 8},
+    {"op": "polygon", "points": [[20, 52], [25, 34], [30, 52]], "color": 8},
+    {"op": "polygon", "points": [[84, 52], [88, 38], [92, 52]], "color": 8}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "campfire",
+  "width": 96,
+  "height": 64,
+  "scale": 6,
+  "frame_ms": 80,
+  "palette": [
+    "#07060f", "#0e0b1c", "#16122b",
+    "#1a1410", "#241b14", "#0b0a12",
+    "#3a2a1c", "#5a3f26", "#2a1f3d", "#3d2c57",
+    "#7a1c0a", "#c2410c", "#f59e0b", "#fde68a", "#f59e0b", "#c2410c",
+    "#07060f", "#07060f", "#f59e0b", "#fde68a", "#07060f", "#07060f",
+    "#3b2413", "#4a2e16", "#5c3a1a", "#4a2e16",
+    "#cfd3e6"
+  ],
+  "cycles": [
+    {"name": "fire", "start": 10, "length": 6, "step_frames": 1, "direction": -1},
+    {"name": "embers", "start": 16, "length": 6, "step_frames": 4, "direction": 1},
+    {"name": "glow", "start": 22, "length": 4, "step_frames": 5, "direction": 1}
+  ],
+  "layers": [
+    {"op": "vgradient", "rect": [0, 0, 96, 44], "colors": [0, 1, 2]},
+    {"op": "sprinkle", "rect": [0, 0, 96, 26], "color": 26, "count": 26, "seed": 12},
+    {"op": "polygon", "points": [[0, 44], [0, 20], [6, 8], [12, 22], [17, 12], [23, 26], [28, 44]], "color": 5},
+    {"op": "polygon", "points": [[70, 44], [74, 24], [79, 10], [84, 24], [89, 14], [96, 30], [96, 44]], "color": 5},
+    {"op": "rect", "rect": [0, 44, 96, 20], "color": 3},
+    {"op": "sprinkle", "rect": [0, 44, 96, 20], "color": 4, "count": 150, "seed": 6, "over": 3},
+    {"op": "ellipse", "rect": [28, 46, 40, 12], "color": 6},
+    {"op": "flow", "rect": [28, 46, 40, 12], "cycle": "glow", "axis": "x", "band": 4, "wobble": 5, "seed": 8, "over": 6},
+    {"op": "polygon", "points": [[60, 50], [72, 26], [84, 50]], "color": 8},
+    {"op": "polygon", "points": [[70, 50], [72, 36], [75, 50]], "color": 9},
+    {"op": "polygon", "points": [[40, 50], [43, 36], [46, 28], [48, 22], [50, 30], [53, 26], [55, 38], [57, 50]], "color": 7},
+    {"op": "flow", "rect": [38, 20, 22, 31], "cycle": "fire", "axis": "y", "band": 2, "wobble": 6, "seed": 3, "over": 7},
+    {"op": "scatter", "rect": [34, 4, 30, 24], "cycle": "embers", "count": 34, "seed": 21},
+    {"op": "rect", "rect": [36, 50, 26, 3], "color": 6},
+    {"op": "line", "from": [36, 51], "to": [61, 51], "color": 7},
+    {"op": "polygon", "points": [[34, 54], [40, 48], [43, 50], [38, 55]], "color": 6},
+    {"op": "polygon", "points": [[60, 55], [55, 50], [58, 48], [64, 54]], "color": 6}
+  ]
+}
