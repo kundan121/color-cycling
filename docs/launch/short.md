@@ -1,0 +1,1 @@
+﻿Your coding agent can now paint moving pixel art. No image model: it writes a small scene file and code renders a looping GIF by cycling the palette. [PLACEHOLDER: attach the owner's chosen GIF, e.g. gallery/waterfall-night.gif] github.com/OWNER/color-cycling
