@@ -1,0 +1,6 @@
+{
+  "name": "color-cycling",
+  "description": "Paint pixel-art scenes that move by palette cycling.",
+  "version": "0.1.0",
+  "author": {"name": "Kundan Singh"}
+}
