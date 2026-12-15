@@ -1,0 +1,38 @@
+{
+  "name": "lava-cave",
+  "width": 96,
+  "height": 64,
+  "scale": 6,
+  "frame_ms": 80,
+  "palette": [
+    "#0d0808", "#1a0f0f", "#2a1812", "#3a2418", "#4d3222",
+    "#120a0a", "#241512", "#3a2a24", "#2a0d05",
+    "#7a1c0a", "#c2410c", "#f59e0b", "#fde68a", "#f59e0b", "#c2410c",
+    "#0d0808", "#0d0808", "#f59e0b", "#fde68a", "#0d0808", "#0d0808"
+  ],
+  "cycles": [
+    {"name": "lava", "start": 9, "length": 6, "step_frames": 2, "direction": 1},
+    {"name": "sparks", "start": 15, "length": 6, "step_frames": 4, "direction": 1}
+  ],
+  "layers": [
+    {"op": "fill", "color": 2},
+    {"op": "sprinkle", "rect": [0, 0, 96, 44], "color": 1, "count": 300, "seed": 3, "over": 2},
+    {"op": "sprinkle", "rect": [0, 0, 96, 44], "color": 3, "count": 160, "seed": 4, "over": 2},
+    {"op": "ellipse", "rect": [20, 0, 56, 38], "color": 0},
+    {"op": "polygon", "points": [[0, 0], [0, 26], [5, 34], [10, 14], [16, 0]], "color": 3},
+    {"op": "polygon", "points": [[0, 0], [0, 18], [4, 24], [8, 10], [11, 0]], "color": 4},
+    {"op": "polygon", "points": [[80, 0], [86, 18], [90, 30], [94, 12], [96, 22], [96, 0]], "color": 3},
+    {"op": "polygon", "points": [[28, 0], [31, 12], [33, 22], [36, 10], [38, 0]], "color": 3},
+    {"op": "polygon", "points": [[56, 0], [60, 8], [63, 16], [66, 6], [68, 0]], "color": 3},
+    {"op": "polygon", "points": [[29, 0], [31, 8], [33, 14], [35, 6], [36, 0]], "color": 4},
+    {"op": "rect", "rect": [0, 44, 96, 20], "color": 6},
+    {"op": "sprinkle", "rect": [0, 44, 96, 20], "color": 7, "count": 140, "seed": 6, "over": 6},
+    {"op": "sprinkle", "rect": [0, 44, 96, 20], "color": 5, "count": 140, "seed": 7, "over": 6},
+    {"op": "polygon", "points": [[0, 52], [20, 48], [44, 49], [66, 47], [96, 46], [96, 56], [70, 58], [44, 60], [20, 60], [0, 58]], "color": 8},
+    {"op": "flow", "rect": [0, 46, 96, 15], "cycle": "lava", "axis": "x", "band": 3, "wobble": 6, "seed": 5, "over": 8},
+    {"op": "ellipse", "rect": [8, 58, 16, 6], "color": 4},
+    {"op": "ellipse", "rect": [60, 59, 18, 5], "color": 3},
+    {"op": "polygon", "points": [[84, 64], [86, 56], [92, 54], [96, 58], [96, 64]], "color": 4},
+    {"op": "scatter", "rect": [30, 4, 38, 32], "cycle": "sparks", "count": 40, "seed": 21}
+  ]
+}
