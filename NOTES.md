@@ -10,3 +10,4 @@
 - 2026-12-16 | Step 0.4 | 28 passed; frames: 240; out.gif and out.html exist. Owner browser look queued.
 - 2026-12-16 | Step 0.5 | Queued for owner (WAITING FOR OWNER).
 - 2026-12-16 | Step 0.6 | Decision made from numeric gates as START.md allows (owner answer: yes): NO-GO, because Check B count is 0.
+2026-12-16 | Step 0.6 | Owner overrode the Check B NO-GO in chat ("Yes, override"). Run continues with Phase 1. Step 0.5 stays WAITING FOR OWNER.

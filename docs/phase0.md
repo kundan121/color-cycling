@@ -44,3 +44,6 @@ Not done: owner's step, queued in plan/OWNER_QUEUE.md.
 - Check D: pass (builder's part; owner's browser look queued)
 - Check E: waiting for owner
 Overall: NO-GO from the plan's numeric gates. Reason: Check B count is 0.
+
+## Owner override
+On 2026-12-16 the owner said in chat: "Yes, override". The Check B NO-GO is overridden by the owner, so the build goes on. Check E is still open (queue row 1).
